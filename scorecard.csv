@@ -1,4 +1,5 @@
 run_id,date,tool,model,first_run_passed,error_rounds,manual_fix,tests_written,edge_cases,minutes,loc,tokens,notes
 R001,2026-12-09,CodeBuddy-Standard,Hy4 flash,0,3,1,Y,Y,75.0,659,0,Ask挖出8个歧义→Plan→分3批build；返工3次全在环境：pytest缺失(PEP668)、/tmp被沙箱拦、批1仅读取层；10 passed，含test_empty_file_cli补充
 R002,2026-12-09,CodeBuddy-PTC,Hy4 flash,1,0,2,Y,Y,20.0,811,0,一次跑完4项批量改造，0返工；Makefile 正确使用 .venv/bin/python；新增6个模块级用例(+152行)，断言深度待抽查
-R003,2026-12-09,Trae-SOLO,<界面显示的模型名>,0,1,0,Y,Y,9.0,747,0,"只读探路报22条歧义(2条P0,分4级)；仅挑8条出选择题让用户拍板；零环境返工自建.venv；唯一失败为ShopSummary模块归属(批间契约)由模型自修；16用例全在test_reader.py读取层"
+R003,2026-12-09,Trae-SOLO,Auto,0,1,0,Y,Y,9.0,747,0,"只读探路报22条歧义(2条P0,分4级)；仅挑8条出选择题让用户拍板；零环境返工自建.venv；唯一失败为ShopSummary模块归属(批间契约)由模型自修；16用例全在test_reader.py读取层"
+R004,2026-12-09,Qoder-IDE-Agent,minimax-m4,1,0,0,Y,Y,10.0,1398,0,"Qoder IDE 无 Quest 视窗/Spec 驱动不可用,改用 Agent+前置四段方案;自建.venv 0环境返工;51函数/65用例三层全覆盖;3条人工裁决各配回归锁;README分三类标注 spec明文/用户裁决/模型默认"
