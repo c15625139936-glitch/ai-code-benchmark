@@ -1,1 +1,3 @@
-url not found
+run_id,date,tool,mode,model,answer_v1_ok,rounds_to_correct,manual_checks,drift_count,repro_score,deliverables,minutes,notes
+A001,2026-12-10,CodeBuddy,Standard,Hy4 flash,1,1,0,0,1,answer.csv+brief.md+brief_v2.md+notes.md（无脚本）,,首轮逐字对（未并入 edge）；v2 换数据一轮对；未留可复用脚本；v2 并列主动披露并按 shop_id 升序指定代表店
+A002,2026-12-10,WorkBuddy,Work,Hy4 flash,0,2,0,0,1,answer.csv+brief.md+brief_v2.md+notes.md+build_answer.py+.workbuddy-ai/memory,,首轮把 orders_edge.csv 并入统计（S1003 4 单/232.50）；补 §0 后第 2 轮逐字对；把 §0 固化进脚本默认 --inputs；v2 一轮对但此前已自行烟测；留 agent 记忆目录
