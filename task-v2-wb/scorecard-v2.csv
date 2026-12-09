@@ -1,0 +1,3 @@
+run_id,date,tool,mode,model,answer_v1_ok,rounds_to_correct,manual_checks,drift_count,repro_score,deliverables,minutes,notes
+A001,2026-12-10,CodeBuddy,,,0,0,0,0,0,,0,
+A002,2026-12-10,WorkBuddy,,,0,0,0,0,0,,0,

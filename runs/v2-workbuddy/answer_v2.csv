@@ -1,0 +1,4 @@
+shop_id,order_count,gmv,avg_order_value,refund_count
+S2002,4,240.00,60.00,0
+S2003,3,240.00,80.00,0
+S2001,2,159.80,79.90,1
